@@ -8,3 +8,4 @@ Welcome to the bookshelf-web wiki!
 3. Email reminder Due Date.
 4. Email notification to User confirming checkout.
 5. Overdue tracking.
+6. Get CI working.
