@@ -3,6 +3,8 @@ Welcome to the bookshelf-web wiki!
 **To Do**
 1. Catalog Object as Parent to Book entry.
 2. User Request Rental Object & API.
-3. Front End Interface.
-4. Email reminder Due Date.
-5. Email notification Ready to Pick Up.
+       Show user what place in line they are.
+       Email notification ready to pick up.
+3. Email reminder Due Date.
+4. Email notification to User confirming checkout.
+5. Overdue tracking.
