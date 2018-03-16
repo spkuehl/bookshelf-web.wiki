@@ -1,7 +1,7 @@
 Welcome to the bookshelf-web wiki!
 
 **To Do**
-1. Catalog Object as Parent to Book entry.
+1. Refactor books app models: Catalog model as parent to Book model.
 2. User Request Rental Object & API.
        Show user what place in line they are.
        Email notification ready to pick up.
