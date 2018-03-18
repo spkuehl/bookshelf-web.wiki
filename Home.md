@@ -9,3 +9,6 @@ Welcome to the bookshelf-web wiki!
 4. Email notification to User confirming checkout.
 5. Overdue tracking.
 6. Get Travis working.
+7. New or Old books field.
+
+What does it mean to be a new book?
