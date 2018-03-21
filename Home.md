@@ -7,8 +7,9 @@ Welcome to the bookshelf-web wiki!
        Email notification ready to pick up.
 3. Email reminder Due Date.
 4. Email notification to User confirming checkout.
-5. Overdue tracking.
+5. Overdue tracking. (Fines)
 6. Get Travis working.
 7. New or Old books field.
+8. User has overdue book therefore can not check out.
 
 What does it mean to be a new book?
