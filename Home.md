@@ -11,5 +11,6 @@ Welcome to the bookshelf-web wiki!
 6. Get Travis working.
 7. New or Old books field.
 8. User has overdue book therefore can not check out.
+9. Users can check out on their own.
 
 What does it mean to be a new book?
