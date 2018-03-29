@@ -12,5 +12,8 @@ Welcome to the bookshelf-web wiki!
 7. New or Old books field.
 8. User has overdue book therefore can not check out.
 9. Users can check out on their own.
+10. Can not check out book with Reservations
+11. Can not Reserve unrented book.
+12. Place in Line Reservation
 
 What does it mean to be a new book?
