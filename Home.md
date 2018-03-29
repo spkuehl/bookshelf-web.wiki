@@ -15,5 +15,6 @@ Welcome to the bookshelf-web wiki!
 10. Can not check out book with Reservations
 11. Can not Reserve unrented book.
 12. Place in Line Reservation
+13. Can not be in Reservation Queue more than once.
 
 What does it mean to be a new book?
